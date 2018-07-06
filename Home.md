@@ -16,10 +16,14 @@ The current status of the project:
 
 Questions:
 
+- Need to add series data resistor and power capacitor?
+- Can we verify the type/model of the LEDs used and their specs
 - Is the shutdown caused by excessive power draw.
 - What is causing this? Bad wiring? Bad LEDs? Insufficient power supply?
 - What code is supposed to drive the LEDS?
 - Where should the Arduino get its power? Can we run it and the LEDs off one large supply and still control it?
 - Does it need a 10 amp supply? https://www.adafruit.com/product/658
+- How to mount board inside case (use standoffs instead of velcro?)
+- Why data out on arduino Pin 13; Pin 6 is used by most demo programs.
 - What else??
 
